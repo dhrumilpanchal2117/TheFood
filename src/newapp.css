@@ -75,6 +75,7 @@ nav a:hover {
   background-color: #222;
   color: white;
   transition: all ease-in-out 0.3s;
+  border: 2px solid white;
 }
 .secondary-btn {
   background: transparent;

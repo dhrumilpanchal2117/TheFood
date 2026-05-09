@@ -22,7 +22,6 @@ function App() {
       desc: 'Creamy pasta with premium ingredients.',
     },
   ];
-
   return (
     <div className="website">
       {/* Navbar */}
@@ -30,7 +29,7 @@ function App() {
         <div className="logo">FOODIE</div>
 
         <nav>
-          <a href="#home">Home</a>
+          <a href="#home" style={{color:'#ffb400'}}>Home</a>
           <a href="#menu">Menu</a>
           <a href="#about">About</a>
           <a href="#gallery">Gallery</a>
@@ -208,14 +207,13 @@ function App() {
         </div>
 
         <form>
-          <input type="text" placeholder="Your Name" />
+          <input type="text" placeholder="Your Name" id="name" name="name"/>
           <input type="email" placeholder="Your Email" />
           <input type="date" />
           <textarea rows="5" placeholder="Message"></textarea>
           <button className="primary-btn">Book Now</button>
         </form>
       </section>
-
       {/* Footer */}
       <footer>
         <div>
