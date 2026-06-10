@@ -43,7 +43,7 @@ function App() {
       <section className="hero" id="home">
         <div className="hero-content">
           <p className="tag">Best Restaurant In Town</p>
-
+          
           <h1>
             Delicious Food
             <span> For Every Mood</span>
